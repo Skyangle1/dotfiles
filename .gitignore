@@ -1,0 +1,81 @@
+# ============================================================
+# SECURITY - Never commit these
+# ============================================================
+
+# Sensitive data & credentials
+.ssh/
+.gnupg/
+.private/
+.secrets/
+.env
+.env.local
+*.key
+*.pem
+*.p12
+
+# Browser profiles (contain passwords, sessions)
+.mozilla/
+.firefox/
+.config/google-chrome/
+.config/chromium/
+.config/BraveSoftware/
+
+# Email clients
+.mail/
+.mutt/
+.neomutt/
+
+# Terminal history (may contain commands with secrets)
+.bash_history
+.zsh_history
+.fish_history
+.python_history
+.histfile
+
+# Cache & temporary files
+.cache/
+.tmp/
+.temp/
+*.swp
+*.swo
+*~
+
+# Local state & session files
+.local/share/
+.recently-used.xbel
+*.log
+
+# IDE & editor metadata
+.vscode/
+.idea/
+.project
+.settings/
+
+# OS specific
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Package managers
+.yarn/
+.npm/
+.pnpm/
+.node_modules/
+
+# Docker
+.docker/config.json
+
+# Kubernetes
+.kube/config
+
+# Cloud provider credentials
+.aws/credentials
+.gcloud/
+.azure/
+
+# ============================================================
+# Safe to include (user should review before adding)
+# ============================================================
+# Uncomment below if you want to ignore these too:
+# .config/nvim/          # May contain plugin API keys
+# .gitconfig             # May contain email/token

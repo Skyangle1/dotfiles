@@ -1,0 +1,1 @@
+/home/sky/RyuZinOh-dotfiles/hypr/conf.d

@@ -1,0 +1,1 @@
+/home/sky/RyuZinOh-dotfiles/nvim/init.lua
